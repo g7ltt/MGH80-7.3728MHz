@@ -1,7 +1,6 @@
-10 RANDOMIZE TIMER
-20 INPUT "How many dice throws"; N
-30 FOR I = 1 TO N
-40 D = INT(RND * 6) + 1
-50 PRINT "Throw"; I; ":"; D
-60 NEXT I
-70 END
+10 INPUT "HOW MANY THROWS"; N
+20 FOR I=1 TO N
+30 D=INT(RND(1)*6)+1
+40 PRINT "THROW"; I; " "; D
+50 NEXT I
+60 END
