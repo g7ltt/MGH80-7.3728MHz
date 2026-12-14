@@ -1,0 +1,8 @@
+10 A= 0
+20 B = 1
+30 PRINT A
+35 IF A>1E30 THEN END
+40 C = A + B
+50 A = B
+60 B = C
+70 GOTO 30
